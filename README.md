@@ -2,7 +2,7 @@
 
 Still in progress.
 
-## partner_choice/
+## partner_choice
 
 Main code that defines the strategies and simulations. 
 
@@ -11,7 +11,7 @@ Main code that defines the strategies and simulations.
 - `fsa_draw.py`: draws strategies as state diagrams 
 - `pairplay.py`: plays two strategies against each other (not done yet)
 
-## tests/
+## tests
 
 Scripts for checking the code.
 
