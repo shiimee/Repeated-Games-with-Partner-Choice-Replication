@@ -15,8 +15,8 @@ delta = 0.8
 
 def check(output, actual, rel_tol=1e-9, abs_tol=1e-12):
     '''
-    Returns True if output is within the margin of error of actual, else False.
-
+    Prints 'PASS' if output is within the margin of error of actual, else 'FAIL'.
+    
     rel_tol : allowed error as a fraction of the numbers' size
     abs_tol : allowed fixed error, needed when actual is 0
     '''
