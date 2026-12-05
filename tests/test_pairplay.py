@@ -68,8 +68,8 @@ print(r)
 print('\n=== TFT vs STFT ===')
 # cycle between CD, DC, ...
 # cycle_start = 0, cycle_length = 2
-# V_i (TFT)  = 0 + (0.8 * 4) / (1 - 0.8^2) = 3.2 / 0.36
-# V_j (STFT) = 4 + (0.8 * 0) / (1 - 0.8^2) = 4 / 0.36r = play(tft, stft, b, delta)
+# V_i (TFT)  = (0.8 * 4) / (1 - 0.8^2) = 3.2 / 0.36
+# V_j (STFT) = (4 + 0.8 * 0) / (1 - 0.8^2) = 4 / 0.36
 r = play(tft, stft, b, delta)
 check(r.cycle_start, 0)
 check(r.cycle_length, 2)
